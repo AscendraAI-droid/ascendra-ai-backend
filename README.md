@@ -268,7 +268,7 @@ git clone https://github.com/AscendraAI-droid/ascendra-ai-backend.git
 cd ascendra-ai-backend
 ```
 
-Replace `YOUR_GITHUB_USERNAME` with the appropriate GitHub account name.
+The repository is maintained by AscendraAI-droid.
 
 ### 2. Create a virtual environment
 
