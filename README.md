@@ -264,7 +264,7 @@ TAVILY_API_KEY=your_tavily_api_key
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/ascendra-ai-backend.git
+git clone https://github.com/AscendraAI-droid/ascendra-ai-backend.git
 cd ascendra-ai-backend
 ```
 
